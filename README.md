@@ -18,6 +18,15 @@ One image summing up the world's news of Sunday 29 November 2026, built for
 4. **Quake rattles Los Angeles** — a magnitude 5.0 tremor shakes the city,
    with smoke seen at the El Segundo refinery.
 
+## Sources
+
+All four stories were first reported on 29 November 2026: Taiwan's local
+election results and nuclear referendum (Taipei), the Kunar school blast
+(The Hindu, 29 Nov), Spain's snap general election (live results, 29 Nov),
+and the California earthquake (USGS via The Hindu, 29 Nov). The image is a
+hand-built front page rendered at 1024×1024 from flat vector panels — no
+photographs — so every story stays legible at a glance.
+
 ## How it works
 
 `entry.png` (1024×1024, rendered from a hand-built front-page layout) is
